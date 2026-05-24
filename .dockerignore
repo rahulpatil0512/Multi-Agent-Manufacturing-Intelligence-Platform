@@ -1,0 +1,9 @@
+**/__pycache__
+**/*.pyc
+**/*.pyo
+*.tar.gz
+.git
+.env
+backend/data/raw
+backend/notebooks
+backend/tests
